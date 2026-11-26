@@ -8,7 +8,7 @@ Last updated: 11/2026
 
 These lecture slides are used in the course Einführung in die Ökonometrie (Introduction to Econometrics), which I teach at Humboldt University of Berlin. The course introduces data preparation and visualization, statistical inference, regression analysis, probability models, and time series analysis.
 
-The slides are in German and are from the summer semester 2026 course. The topic numbers correspond to Chapters 1–12 of the course textbook.
+The original German slides are from the summer semester 2026 course. English versions are available in [Slides/English](Slides/English), prepared in November 2026. The topic numbers correspond to Chapters 1–12 of the course textbook.
 
 ## Complementary curriculum
 
@@ -28,27 +28,31 @@ You are free to use the content from these slides, provided appropriate credit i
 
 ## Topics
 
-| Topic | Content |
-| ----- | ------- |
-| 01 | [Datenursprünge / Origins of data](Slides/Topic_01.pdf) |
-| 02 | [Datenaufbereitung / Preparing data for analysis](Slides/Topic_02.pdf) |
-| 03 | [Explorative Datenanalyse / Exploratory data analysis](Slides/Topic_03.pdf) |
-| 04 | [Vergleiche und Korrelationen / Comparison and correlation](Slides/Topic_04.pdf) |
-| 05 | [Verallgemeinerung aus Daten / Generalizing from a dataset](Slides/Topic_05.pdf) |
-| 06 | [Hypothesen testen / Testing hypotheses](Slides/Topic_06.pdf) |
-| 07 | [Einfache Regressionen / Simple regression](Slides/Topic_07.pdf) |
-| 08 | [Komplexe Muster und unübersichtliche Daten / Complicated patterns and messy data](Slides/Topic_08.pdf) |
-| 09 | [Verallgemeinerung aus Regressionsergebnissen / Generalizing regression results](Slides/Topic_09.pdf) |
-| 10 | [Multiple Regression / Multiple linear regression](Slides/Topic_10.pdf) |
-| 11 | [Modellierung von Wahrscheinlichkeiten / Probability models](Slides/Topic_11.pdf) |
-| 12 | [Zeitreihenanalyse / Time series analysis](Slides/Topic_12.pdf) |
+| Topic | Content (German slides) | English slides |
+| ----- | ------- | -------------- |
+| 01 | [Datenursprünge / Origins of data](Slides/Topic_01.pdf) | [English](Slides/English/Topic_01.pdf) |
+| 02 | [Datenaufbereitung / Preparing data for analysis](Slides/Topic_02.pdf) | [English](Slides/English/Topic_02.pdf) |
+| 03 | [Explorative Datenanalyse / Exploratory data analysis](Slides/Topic_03.pdf) | [English](Slides/English/Topic_03.pdf) |
+| 04 | [Vergleiche und Korrelationen / Comparison and correlation](Slides/Topic_04.pdf) | [English](Slides/English/Topic_04.pdf) |
+| 05 | [Verallgemeinerung aus Daten / Generalizing from a dataset](Slides/Topic_05.pdf) | [English](Slides/English/Topic_05.pdf) |
+| 06 | [Hypothesen testen / Testing hypotheses](Slides/Topic_06.pdf) | [English](Slides/English/Topic_06.pdf) |
+| 07 | [Einfache Regressionen / Simple regression](Slides/Topic_07.pdf) | [English](Slides/English/Topic_07.pdf) |
+| 08 | [Komplexe Muster und unübersichtliche Daten / Complicated patterns and messy data](Slides/Topic_08.pdf) | [English](Slides/English/Topic_08.pdf) |
+| 09 | [Verallgemeinerung aus Regressionsergebnissen / Generalizing regression results](Slides/Topic_09.pdf) | [English](Slides/English/Topic_09.pdf) |
+| 10 | [Multiple Regression / Multiple linear regression](Slides/Topic_10.pdf) | [English](Slides/English/Topic_10.pdf) |
+| 11 | [Modellierung von Wahrscheinlichkeiten / Probability models](Slides/Topic_11.pdf) | [English](Slides/English/Topic_11.pdf) |
+| 12 | [Zeitreihenanalyse / Time series analysis](Slides/Topic_12.pdf) | [English](Slides/English/Topic_12.pdf) |
+
+The English folder also contains the [course overview](Slides/English/Intro_CourseOverview.pdf), [DA2 introduction](Slides/English/Intro_DA2.pdf) and [exam preparation slides](Slides/English/Exam_Preparation.pdf). These translations retain the dates and course arrangements in the source slides; the short DA2 introduction retains its historical 2020 date.
 
 ## Files and Folders
 
 | Directory | File | Description | Additional Information |
 | --- | --- | --- | --- |
 | `Slides` | | Folder containing lecture slides | - |
-| `Slides` | `Topic_XX.pdf` | Lecture slides on topic XX | Summer semester 2026 |
+| `Slides` | `Topic_XX.pdf` | German lecture slides on topic XX | Summer semester 2026 |
+| `Slides/English` | `Topic_XX.pdf` | English lecture slides on topic XX | English editions, November 2026 |
+| `Slides/English` | Other PDFs | Course overview, DA2 introduction and exam preparation | Original source dates retained |
 
 ## Acknowledgements
 
